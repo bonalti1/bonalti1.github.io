@@ -1,127 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NANO Terms of Use</title>
-  <!-- NANO icon, 64×64, inline so the page needs no image file -->
-  <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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" />
-  <link rel="stylesheet" href="css/legal.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting to NANO Terms of Use...</title>
+  <link rel="canonical" href="https://bonalti1.github.io/nano-app/terms.html">
+  <meta http-equiv="refresh" content="0; url=https://bonalti1.github.io/nano-app/terms.html">
+  <script>
+    window.location.replace("https://bonalti1.github.io/nano-app/terms.html" + window.location.search + window.location.hash);
+  </script>
 </head>
 <body>
-  <header class="top">
-    <div class="top-inner">
-      <a class="brand" href="support.html">NANO</a>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">English</button>
-        <button type="button" data-lang="es" aria-pressed="false">Español</button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <!-- The effective date is set in ONE place: EFFECTIVE_DATE in
-         js/legal.js (fills both languages on privacy + terms). The text
-         inside [data-effective-date] is only a no-JavaScript fallback.
-         Have a lawyer review before publishing. -->
-    <article lang="en">
-      <h1>Terms of Use</h1>
-      <p class="meta">NANO: Learn &amp; Play · Effective <span data-effective-date>November 2026</span></p>
-
-      <div class="summary">
-        <p>These terms apply to the NANO: Learn &amp; Play app (shown as “NANO” on the home screen), made by Rolando Pena, doing business as Bonalti, an individual developer in Rio Grande City, Texas, USA (“Bonalti”, “we”, “us”). NANO is licensed to you under <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s Standard End User License Agreement</a>, which is part of these terms. If anything here conflicts with Apple’s agreement, Apple’s agreement controls.</p>
-      </div>
-
-      <h2>Who can use NANO</h2>
-      <p>NANO is set up and managed by a parent or legal guardian who is at least 18 years old. Children use NANO under that adult’s supervision. By setting up NANO, you confirm you are the child’s parent or guardian.</p>
-
-      <h2>Subscriptions</h2>
-      <ul>
-        <li>NANO offers auto-renewing subscriptions (monthly and yearly). The price and billing period are shown before you confirm.</li>
-        <li>Payment is charged to your Apple Account when you confirm the purchase, or when a free trial ends.</li>
-        <li>Your subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.</li>
-        <li>You can manage or cancel anytime in your iPhone’s Settings → your name → Subscriptions. Canceling stops future renewals; the current period stays active until it ends.</li>
-        <li>If a free trial is offered and you subscribe before it ends, any unused part of the trial ends when you subscribe.</li>
-        <li>Refunds are handled by Apple under its policies. You can request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
-      </ul>
-
-      <h2>How app blocking works</h2>
-      <p>NANO uses Apple’s Screen Time frameworks to pause the apps you choose and reopen them for a set time after your child completes a learning session. Blocking depends on Apple’s systems and on how the device is set up. For the strongest protection, your child’s Apple Account must be a child member of your Family Sharing group. While protection is on, NANO keeps the iPhone’s date and time set automatically. You can turn protection off at any time in NANO → Parents → Settings. We work hard to make blocking reliable, but we cannot guarantee that it can never be bypassed or interrupted (for example, by changes in device settings, iOS updates or Apple service issues).</p>
-
-      <h2>Learning content</h2>
-      <p>NANO’s questions and lessons are educational practice for children. They are not a substitute for school, professional instruction or professional advice of any kind, including medical or safety advice.</p>
-
-      <h2>Acceptable use</h2>
-      <p>Don’t copy, modify, reverse-engineer or redistribute NANO, or use it in any way that breaks the law or Apple’s terms.</p>
-
-      <h2>Our content</h2>
-      <p>NANO, including its characters Natalia and Noah, artwork, games, questions and lessons, belongs to Rolando Pena, doing business as Bonalti, and is protected by copyright and trademark law.</p>
-
-      <h2>Disclaimers and limits of liability</h2>
-      <p>To the extent the law allows, NANO is provided “as is” without warranties, and our total liability for any claim related to NANO is limited to the amount you paid for NANO in the 12 months before the claim. Some places don’t allow these limits, so they may not apply to you.</p>
-
-      <h2>Changes</h2>
-      <p>We may update these terms. We will change the date above and, for important changes, tell you in the app. Continuing to use NANO after an update means you accept the new terms.</p>
-
-      <h2>Governing law</h2>
-      <p>These terms are governed by the laws of the State of Texas, USA, without regard to its conflict-of-law rules, except where the law of your place of residence requires otherwise.</p>
-
-      <h2>Contact</h2>
-      <p>Rolando Pena, doing business as Bonalti<br>Rio Grande City, Texas, USA<br><a href="mailto:bonalti1@icloud.com">bonalti1@icloud.com</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></p>
-    </article>
-
-    <article lang="es">
-      <h1>Términos de uso</h1>
-      <p class="meta">NANO: Learn &amp; Play · Vigentes desde <span data-effective-date>noviembre de 2026</span></p>
-
-      <div class="summary">
-        <p>Estos términos aplican a la app NANO: Learn &amp; Play (se muestra como “NANO” en la pantalla de inicio), creada por Rolando Pena, que opera como Bonalti, un desarrollador independiente en Rio Grande City, Texas, EE. UU. (“Bonalti”, “nosotros”). NANO se te otorga bajo licencia según el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrato de Licencia de Usuario Final estándar de Apple</a>, que forma parte de estos términos. Si algo aquí contradice el contrato de Apple, prevalece el contrato de Apple.</p>
-      </div>
-
-      <h2>Quién puede usar NANO</h2>
-      <p>NANO lo configura y administra un padre, madre o tutor legal de al menos 18 años. Los niños usan NANO bajo la supervisión de ese adulto. Al configurar NANO, confirmas que eres el padre, madre o tutor del niño.</p>
-
-      <h2>Suscripciones</h2>
-      <ul>
-        <li>NANO ofrece suscripciones de renovación automática (mensual y anual). El precio y el periodo de cobro se muestran antes de confirmar.</li>
-        <li>El pago se cobra a tu cuenta de Apple al confirmar la compra, o al terminar una prueba gratis.</li>
-        <li>Tu suscripción se renueva automáticamente a menos que la canceles al menos 24 horas antes de que termine el periodo actual. La renovación se cobra dentro de las 24 horas previas al fin del periodo.</li>
-        <li>Puedes administrarla o cancelarla en cualquier momento en Configuración del iPhone → tu nombre → Suscripciones. Al cancelar se detienen las renovaciones; el periodo actual sigue activo hasta que termine.</li>
-        <li>Si se ofrece una prueba gratis y te suscribes antes de que termine, la parte no usada de la prueba termina al suscribirte.</li>
-        <li>Los reembolsos los maneja Apple según sus políticas. Puedes solicitarlo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
-      </ul>
-
-      <h2>Cómo funciona el bloqueo de apps</h2>
-      <p>NANO usa las herramientas de Tiempo en pantalla de Apple para pausar las apps que elijas y volver a abrirlas por un tiempo después de que tu hijo complete una sesión de aprendizaje. El bloqueo depende de los sistemas de Apple y de cómo esté configurado el dispositivo. Para la protección más fuerte, la cuenta de Apple de tu hijo debe ser miembro menor de tu grupo de Compartir en familia. Mientras la protección está activada, NANO mantiene la fecha y la hora del iPhone en automático. Puedes desactivar la protección en cualquier momento en NANO → Padres → Ajustes. Trabajamos para que el bloqueo sea confiable, pero no podemos garantizar que nunca se pueda evadir o interrumpir (por ejemplo, por cambios en la configuración del dispositivo, actualizaciones de iOS o fallas en servicios de Apple).</p>
-
-      <h2>Contenido educativo</h2>
-      <p>Las preguntas y lecciones de NANO son práctica educativa para niños. No sustituyen la escuela, la enseñanza profesional ni ningún tipo de consejo profesional, incluidos consejos médicos o de seguridad.</p>
-
-      <h2>Uso aceptable</h2>
-      <p>No copies, modifiques, apliques ingeniería inversa ni redistribuyas NANO, ni lo uses de forma que viole la ley o los términos de Apple.</p>
-
-      <h2>Nuestro contenido</h2>
-      <p>NANO, incluidos sus personajes Natalia y Noah, ilustraciones, juegos, preguntas y lecciones, pertenece a Rolando Pena, que opera como Bonalti, y está protegido por las leyes de derechos de autor y marcas.</p>
-
-      <h2>Exención de garantías y límite de responsabilidad</h2>
-      <p>En la medida en que la ley lo permita, NANO se ofrece “tal cual”, sin garantías, y nuestra responsabilidad total por cualquier reclamo relacionado con NANO se limita a lo que pagaste por NANO en los 12 meses anteriores al reclamo. Algunos lugares no permiten estos límites, por lo que podrían no aplicarte.</p>
-
-      <h2>Cambios</h2>
-      <p>Podemos actualizar estos términos. Cambiaremos la fecha de arriba y, si son cambios importantes, te avisaremos en la app. Seguir usando NANO después de una actualización significa que aceptas los nuevos términos.</p>
-
-      <h2>Ley aplicable</h2>
-      <p>Estos términos se rigen por las leyes del Estado de Texas, EE. UU., sin considerar sus normas sobre conflicto de leyes, salvo donde la ley de tu lugar de residencia exija otra cosa.</p>
-
-      <h2>Contacto</h2>
-      <p>Rolando Pena, que opera como Bonalti<br>Rio Grande City, Texas, EE. UU.<br><a href="mailto:bonalti1@icloud.com">bonalti1@icloud.com</a> · <a href="support.html">Ayuda</a> · <a href="privacy.html">Política de privacidad</a></p>
-    </article>
-
-    <footer>
-      <a href="privacy.html">Privacy · Privacidad</a>
-      <a href="terms.html">Terms · Términos</a>
-      <a href="support.html">Support · Ayuda</a>
-    </footer>
-  </main>
-  <script src="js/legal.js"></script>
+  <p>This page has moved. <a href="https://bonalti1.github.io/nano-app/terms.html">Go to the NANO Terms of Use</a>.</p>
 </body>
 </html>

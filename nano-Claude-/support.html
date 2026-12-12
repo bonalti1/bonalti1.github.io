@@ -1,121 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NANO Support</title>
-  <!-- NANO icon, 64×64, inline so the page needs no image file -->
-  <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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" />
-  <link rel="stylesheet" href="css/legal.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting to NANO Support...</title>
+  <link rel="canonical" href="https://bonalti1.github.io/nano-app/support.html">
+  <meta http-equiv="refresh" content="0; url=https://bonalti1.github.io/nano-app/support.html">
+  <script>
+    window.location.replace("https://bonalti1.github.io/nano-app/support.html" + window.location.search + window.location.hash);
+  </script>
 </head>
 <body>
-  <header class="top">
-    <div class="top-inner">
-      <a class="brand" href="support.html">NANO</a>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">English</button>
-        <button type="button" data-lang="es" aria-pressed="false">Español</button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <article lang="en">
-      <h1>NANO Support</h1>
-      <p class="meta">NANO: Learn &amp; Play · Questions? Email <a href="mailto:bonalti1@icloud.com">bonalti1@icloud.com</a>. We answer within 2 business days.</p>
-
-      <h2>Setting up</h2>
-      <h3>Which iPhone do I install NANO on?</h3>
-      <p>Your child’s iPhone. NANO pauses apps on the iPhone it’s installed on. (This version is for iPhone only.)</p>
-      <h3>Why does NANO ask about Family Sharing?</h3>
-      <p>When your child’s Apple Account is a child member of your Family Sharing group, a parent approves NANO and your child can’t turn it off or delete it. Without Family Sharing, blocking still works, but your child could switch it off in Settings. To add your child: on your own iPhone, open Settings → your name → Family → Add Member. Then reinstall NANO on your child’s device and finish setup.</p>
-      <h3>How do I choose which apps get locked?</h3>
-      <p>Open NANO → Parents (enter your PIN) → Settings → <strong>Choose real apps on this device</strong>. Pick apps, whole categories or websites and tap Done. They lock right away. NANO can’t see the names of what you pick; Apple keeps that private.</p>
-
-      <h2>Everyday use</h2>
-      <h3>How does my child unlock play time?</h3>
-      <p>On the NANO screen your child plays a quest or a mini-game and answers 4 learning questions. A wrong answer brings a new question, so guessing doesn’t work. When the session is done, the locked apps open for the time you chose (15, 20 or 30 minutes) and then lock again automatically.</p>
-      <h3>Where do I see what my child learned?</h3>
-      <p>Parents → Progress shows today’s minutes earned, accuracy, best subject, skills mastered and missed questions. Tap <strong>Share Report</strong> to send it to your own phone.</p>
-      <h3>Why can’t I change the iPhone’s date and time?</h3>
-      <p>While protection is on, NANO keeps the date and time set automatically, so the clock can’t be changed to stretch play time. If you turn protection off, the setting is released.</p>
-      <h3>How do I turn NANO’s protection off?</h3>
-      <p>Open NANO → Parents (enter your PIN) → Settings → Protection → <strong>Turn protection off</strong>, then tap it again to confirm. Nothing stays locked until you tap <strong>Turn protection back on</strong>. Your child can still play NANO and learn.</p>
-      <h3>I forgot my parent PIN.</h3>
-      <p>For your child’s safety, the PIN can’t be reset inside the app. Delete NANO and reinstall it, then set a new PIN. This also erases your child’s progress in NANO. Your subscription stays active (tap Restore purchase if asked).</p>
-
-      <h2>Subscription</h2>
-      <h3>How do I cancel?</h3>
-      <p>On the iPhone that made the purchase: Settings → your name → Subscriptions → NANO → Cancel Subscription. Apple handles all billing.</p>
-      <h3>I paid but NANO asks me to subscribe.</h3>
-      <p>On the subscription screen, tap <strong>Restore purchase</strong> while signed in to the same Apple Account that paid.</p>
-      <h3>My child’s account needs approval to buy.</h3>
-      <p>If your child’s account uses Ask to Buy, you’ll get a request on your own device. Approve it and NANO unlocks automatically. You can keep setting up while you wait.</p>
-      <h3>I subscribed on my own iPhone, but my child’s iPhone asks to subscribe.</h3>
-      <p>Make sure your child is in your Family Sharing group with Purchase Sharing turned on (Settings → your name → Family). Then open NANO on your child’s iPhone and tap <strong>Restore purchase</strong>.</p>
-      <h3>NANO says “NANO needs a grown-up.”</h3>
-      <p>The subscription has ended. Enter your parent PIN to renew it. If you don’t want to renew, tap <strong>Not now — go to Parents settings</strong>, where you can turn protection off so no apps stay locked.</p>
-      <h3>How do I get a refund?</h3>
-      <p>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-
-      <h2>Privacy</h2>
-      <p>Everything NANO stores stays on your child’s iPhone. NANO has no accounts, ads, analytics or tracking, and makes no network connections of its own. To delete everything NANO stored, delete the app. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
-
-      <h2>Contact</h2>
-      <p>Rolando Pena, doing business as Bonalti<br>Rio Grande City, Texas, USA<br><a href="mailto:bonalti1@icloud.com">bonalti1@icloud.com</a></p>
-    </article>
-
-    <article lang="es">
-      <h1>Ayuda de NANO</h1>
-      <p class="meta">NANO: Learn &amp; Play · ¿Preguntas? Escribe a <a href="mailto:bonalti1@icloud.com">bonalti1@icloud.com</a>. Respondemos en 2 días hábiles.</p>
-
-      <h2>Configuración</h2>
-      <h3>¿En qué iPhone instalo NANO?</h3>
-      <p>En el iPhone de tu hijo. NANO pausa las apps del iPhone donde está instalado. (Esta versión es solo para iPhone.)</p>
-      <h3>¿Por qué NANO pregunta por Compartir en familia?</h3>
-      <p>Cuando la cuenta de Apple de tu hijo es miembro menor de tu grupo de Compartir en familia, un padre aprueba NANO y tu hijo no puede desactivarlo ni borrarlo. Sin Compartir en familia el bloqueo funciona, pero tu hijo podría desactivarlo en Configuración. Para agregar a tu hijo: en tu propio iPhone, abre Configuración → tu nombre → Familia → Agregar miembro. Luego vuelve a instalar NANO en el dispositivo de tu hijo y termina la configuración.</p>
-      <h3>¿Cómo elijo qué apps se bloquean?</h3>
-      <p>Abre NANO → Padres (ingresa tu PIN) → Ajustes → <strong>Elegir apps reales en este dispositivo</strong>. Elige apps, categorías completas o sitios web y toca OK. Se bloquean de inmediato. NANO no puede ver los nombres de lo que eliges; Apple lo mantiene privado.</p>
-
-      <h2>Uso diario</h2>
-      <h3>¿Cómo desbloquea mi hijo el tiempo de juego?</h3>
-      <p>En la pantalla de NANO tu hijo juega una misión o un mini-juego y responde 4 preguntas de aprendizaje. Una respuesta incorrecta trae una pregunta nueva, así que adivinar no funciona. Al terminar, las apps bloqueadas se abren por el tiempo que elegiste (15, 20 o 30 minutos) y luego se bloquean solas.</p>
-      <h3>¿Dónde veo lo que aprendió mi hijo?</h3>
-      <p>Padres → Progreso muestra los minutos ganados hoy, precisión, mejor materia, habilidades dominadas y preguntas falladas. Toca <strong>Compartir reporte</strong> para enviarlo a tu propio teléfono.</p>
-      <h3>¿Por qué no puedo cambiar la fecha y la hora del iPhone?</h3>
-      <p>Mientras la protección está activada, NANO mantiene la fecha y la hora en automático, para que no se pueda cambiar el reloj y alargar el tiempo de juego. Si desactivas la protección, esa opción se libera.</p>
-      <h3>¿Cómo desactivo la protección de NANO?</h3>
-      <p>Abre NANO → Padres (ingresa tu PIN) → Ajustes → Protección → <strong>Desactivar la protección</strong>, y tócalo otra vez para confirmar. Nada queda bloqueado hasta que toques <strong>Volver a activar la protección</strong>. Tu hijo puede seguir jugando NANO y aprendiendo.</p>
-      <h3>Olvidé mi PIN de padre.</h3>
-      <p>Por la seguridad de tu hijo, el PIN no se puede restablecer dentro de la app. Borra NANO, vuelve a instalarlo y crea un PIN nuevo. Esto también borra el progreso de tu hijo en NANO. Tu suscripción sigue activa (toca Restaurar compra si se te pide).</p>
-
-      <h2>Suscripción</h2>
-      <h3>¿Cómo cancelo?</h3>
-      <p>En el iPhone con el que se hizo la compra: Configuración → tu nombre → Suscripciones → NANO → Cancelar suscripción. Apple maneja todos los cobros.</p>
-      <h3>Pagué pero NANO me pide suscribirme.</h3>
-      <p>En la pantalla de suscripción, toca <strong>Restaurar compra</strong> con la misma cuenta de Apple que pagó.</p>
-      <h3>La cuenta de mi hijo necesita aprobación para comprar.</h3>
-      <p>Si la cuenta de tu hijo usa Solicitar la compra, recibirás una solicitud en tu propio dispositivo. Apruébala y NANO se desbloquea solo. Puedes seguir configurando mientras tanto.</p>
-      <h3>Me suscribí en mi propio iPhone, pero el iPhone de mi hijo me pide suscribirme.</h3>
-      <p>Asegúrate de que tu hijo esté en tu grupo de Compartir en familia con Compartir compras activado (Configuración → tu nombre → Familia). Luego abre NANO en el iPhone de tu hijo y toca <strong>Restaurar compra</strong>.</p>
-      <h3>NANO dice “NANO necesita a un adulto”.</h3>
-      <p>La suscripción terminó. Escribe tu PIN de padre para renovarla. Si no quieres renovar, toca <strong>Ahora no — ir a la configuración de Padres</strong>, donde puedes desactivar la protección para que ninguna app quede bloqueada.</p>
-      <h3>¿Cómo pido un reembolso?</h3>
-      <p>Los reembolsos los maneja Apple en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-
-      <h2>Privacidad</h2>
-      <p>Todo lo que NANO guarda se queda en el iPhone de tu hijo. NANO no tiene cuentas, anuncios, analíticas ni rastreo, y no se conecta a internet por su cuenta. Para borrar todo lo que NANO guardó, borra la app. Lee la <a href="privacy.html">Política de privacidad</a> completa.</p>
-
-      <h2>Contacto</h2>
-      <p>Rolando Pena, que opera como Bonalti<br>Rio Grande City, Texas, EE. UU.<br><a href="mailto:bonalti1@icloud.com">bonalti1@icloud.com</a></p>
-    </article>
-
-    <footer>
-      <a href="privacy.html">Privacy · Privacidad</a>
-      <a href="terms.html">Terms · Términos</a>
-      <a href="support.html">Support · Ayuda</a>
-    </footer>
-  </main>
-  <script src="js/legal.js"></script>
+  <p>This page has moved. <a href="https://bonalti1.github.io/nano-app/support.html">Go to the NANO Support</a>.</p>
 </body>
 </html>
